@@ -90,10 +90,10 @@ jobs:
             7z x Skia-Windows-Release-x64.zip -oskia -y
           elif [[ "${{ runner.os }}" == "macOS" ]] ; then
             wget https://github.com/aseprite/skia/releases/download/m124-08a5439a6b/Skia-macOS-Release-arm64.zip
-            7z x Skia-macOS-Release-arm64.zip -d skia
+            7z x Skia-macOS-Release-arm64.zip -oskia -y
           else
             wget https://github.com/aseprite/skia/releases/download/m124-08a5439a6b/Skia-Linux-Release-x64.zip
-            7z x Skia-Linux-Release-x64.zip -d skia
+            7z x Skia-Linux-Release-x64.zip -oskia -y
           fi
       - uses: aseprite/get-ninja@main
       - uses: ilammy/msvc-dev-cmd@v1.13.0
